@@ -1,0 +1,10 @@
+torch
+torchvision
+torchaudio
+transformers
+bitsandbytes
+peft
+accelerate
+skyfield
+protobuf
+huggingface_hub
